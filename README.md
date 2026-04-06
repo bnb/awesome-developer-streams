@@ -4,6 +4,7 @@
 
 *Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing, focusing on developers + streaming. 📺*
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for developer workflow orchestration, automated streaming tooling, and multi-agent coordination. MIT licensed.
 #### Meta stuff about this awesome list:
 If you'd like to add a dev streamer to `awesome-developer-streams`, be sure to read the [contribution guidelines](CONTRIBUTING.md), make your change to this file and [open a pull request](https://opensource.guide/how-to-contribute/#opening-a-pull-request)!
 
