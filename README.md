@@ -14,6 +14,7 @@ Like `awesome-developer-streams`? Reach out to [@bitandbang](https://twitter.com
 **NOTE** You can add **as many platforms** to "Streaming on" and **as many links** to "Links" as you'd like - either for yourself or for whoever you're PRing in.
 
 ---
+- [Gitstar](https://dev.gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=bnb_awesome-developer-streams) - Follow developers on GitHub and get a feed of what they star and build.
 ### Streamer Name OR Preferred Handle
 #### What (Name || Pref Handle) streams:
 - IoT, Web Development, Hardware Hacking, 3D Printing, Node.js, JavaScript
