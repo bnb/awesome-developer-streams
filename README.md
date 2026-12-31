@@ -41,6 +41,7 @@ NEW: Be sure to check out the [Twitch directory listings](#twitch) at the end
 - [The 6 Figure Developer](#john-callaway) - **streaming:** Podcast by [John Callway](#john-callaway), [Clayton Hunt](#clayton-hunt) and [Jon Ash](#jon-ash), .NET, C#, Blazor
 
 ---
+- [JSON Viewer & Formatter](https://neocortexai.in/json-viewer) - Fast, privacy-first JSON viewer, formatter, pretty printer, and editor for Chrome.
 ## A
 
 - [Aaron Schlesiner](#arschles) - **streaming:** Go/Golang, Python, Javascript, Kubernetes, Helm, Cloud Native
